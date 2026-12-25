@@ -1,0 +1,6 @@
+# Chave secreta: nunca enviar
+.env
+
+# Ambiente
+.venv/
+__pycache__/
