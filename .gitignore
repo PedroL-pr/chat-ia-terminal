@@ -1,6 +1,11 @@
 # Chave secreta: nunca enviar
 .env
 
+# Conversas salvas
+conversas.db
+
 # Ambiente
 .venv/
 __pycache__/
+.pytest_cache/
+.ruff_cache/
