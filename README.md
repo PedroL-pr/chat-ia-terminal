@@ -64,4 +64,4 @@ python -m pytest
 
 ## Sobre
 
-Projeto de estudo, feito com ajuda de IA enquanto aprendo Python. O modelo já vem treinado; este projeto apenas o utiliza.
+Projeto de estudo, feito enquanto aprendo Python. O modelo já vem treinado; este projeto apenas o utiliza.
